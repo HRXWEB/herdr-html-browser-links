@@ -1,0 +1,5 @@
+{
+  "title": "HTML Browser Links",
+  "place": "none",
+  "link_handlers": [{ "kind": "file", "pattern": "(?i)\\.html?$" }]
+}
