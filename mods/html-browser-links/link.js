@@ -13,6 +13,6 @@ export async function handleLink({ link, source }) {
     return "handled";
   }
 
-  run("pane.split", { pane: source.pane, direction: "right", argv: [executable, "open", link.path] });
+  run("pane.split", { pane: source.pane, direction: "right", argv: [executable, "open", "--no-merge", link.path] });
   return "handled";
 }
